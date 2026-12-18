@@ -1,0 +1,65 @@
+[
+  {
+    "id": "001",
+    "title": "Website to Video",
+    "path": "tips/001-website-to-video.md",
+    "outcome": "A branded promotional video generated from any website, plus reference-inspired variants and localized voiceovers",
+    "tools": "Codex, HyperFrames, a text-to-speech provider"
+  },
+  {
+    "id": "002",
+    "title": "Cinematic Backlight Portraits",
+    "path": "tips/002-cinematic-backlight-portraits.md",
+    "outcome": "Three consistent, editorial 4:5 portraits from one reference photo, lit by a window, sheer curtains or a studio panel",
+    "tools": "Any image generator that accepts reference images"
+  },
+  {
+    "id": "003",
+    "title": "Shared repo instructions",
+    "path": "tips/003-shared-repo-instructions.md",
+    "outcome": "A shared project guide and a repeatable check",
+    "tools": "Claude Code and Codex"
+  },
+  {
+    "id": "004",
+    "title": "Verify an agent-built change",
+    "path": "tips/004-agentic-coding-verification.md",
+    "outcome": "A PR summary with acceptance criteria and evidence for the exact commit",
+    "tools": "Coding agent, project tests and local or staging runtime"
+  },
+  {
+    "id": "005",
+    "title": "Replace a generic landing page headline",
+    "path": "tips/005-landing-page-critique.md",
+    "outcome": "A critique with two visible changes",
+    "tools": "Taste Index and a browser"
+  },
+  {
+    "id": "006",
+    "title": "Check a shared Claude Code and Codex setup",
+    "path": "tips/006-shared-instructions.md",
+    "outcome": "One project rule with a working failure example",
+    "tools": "Git and Python 3"
+  },
+  {
+    "id": "007",
+    "title": "Turn a screenshot into a responsive layout brief",
+    "path": "tips/007-screenshot-to-layout.md",
+    "outcome": "An implementation brief with measurable constraints",
+    "tools": "Screenshot and browser"
+  },
+  {
+    "id": "008",
+    "title": "Catch a broken keyboard action",
+    "path": "tips/008-responsive-check.md",
+    "outcome": "A failing test followed by a passing run",
+    "tools": "Node.js and Playwright"
+  },
+  {
+    "id": "009",
+    "title": "Review an AI-generated pull request",
+    "path": "tips/009-review-evidence.md",
+    "outcome": "A short review tied to a specific change",
+    "tools": "Git and Python 3"
+  }
+]

@@ -4,6 +4,22 @@ Turn a website into a promo video, light a portrait, or set up a coding agent. E
 
 *Maintained by [@admud](https://github.com/admud) · [CC BY 4.0](LICENSE) · New playbooks added as they are built*
 
+![Fold before and after, from a generic headline to a small press fair with a workshop link](examples/comparison.png)
+
+**Try the same example** · [Critique the copy](tips/005-landing-page-critique.md) → [Specify the layout](tips/007-screenshot-to-layout.md) → [Test the keyboard action](tips/008-responsive-check.md)
+
+## Install the review skill
+
+Review the [skill instructions](skills/ai-builder-playbook/SKILL.md), then run this from your project with Node.js installed.
+
+```sh
+npx skills add admud/ai-builder-playbook --skill ai-builder-playbook --agent claude-code codex
+```
+
+Ask your agent to “Use ai-builder-playbook to review my diff, test one failure case and draft the evidence for my PR.”
+
+[JSON catalog](index.json) · [Contribute a tested workflow](CONTRIBUTING.md) · [Mud AI Builder](https://github.com/admud/mudaibuilder)
+
 ## Playbooks
 
 | # | Playbook | What you make | Tools |
@@ -12,8 +28,15 @@ Turn a website into a promo video, light a portrait, or set up a coding agent. E
 | 002 | [Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md) | Three consistent, editorial 4:5 portraits from one reference photo, lit by a window, sheer curtains or a studio panel | Any image generator that accepts reference images |
 | 003 | [Shared repo instructions](tips/003-shared-repo-instructions.md) | A shared project guide and a repeatable check | Claude Code and Codex |
 | 004 | [Verify an agent-built change](tips/004-agentic-coding-verification.md) | A PR summary with acceptance criteria and evidence for the exact commit | Coding agent, project tests and local or staging runtime |
+| 005 | [Replace a generic landing page headline](tips/005-landing-page-critique.md) | A critique with two visible changes | Taste Index and a browser |
+| 006 | [Check a shared Claude Code and Codex setup](tips/006-shared-instructions.md) | One project rule with a working failure example | Git and Python 3 |
+| 007 | [Turn a screenshot into a responsive layout brief](tips/007-screenshot-to-layout.md) | An implementation brief with measurable constraints | Screenshot and browser |
+| 008 | [Catch a broken keyboard action](tips/008-responsive-check.md) | A failing test followed by a passing run | Node.js and Playwright |
+| 009 | [Review an AI-generated pull request](tips/009-review-evidence.md) | A short review tied to a specific change | Git and Python 3 |
 
 ### By topic
+
+- **Worked examples** — [005 Headline critique](tips/005-landing-page-critique.md) · [006 Shared setup](tips/006-shared-instructions.md) · [007 Layout brief](tips/007-screenshot-to-layout.md) · [008 Keyboard test](tips/008-responsive-check.md) · [009 PR review](tips/009-review-evidence.md)
 
 - **AI video and motion:** [001 Website to Video](tips/001-website-to-video.md)
 - **AI images and portraits:** [002 Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md)

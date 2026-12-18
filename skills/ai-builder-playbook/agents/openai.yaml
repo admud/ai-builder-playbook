@@ -1,0 +1,3 @@
+interface:
+  display_name: "AI Builder Playbook"
+  short_description: "Verify agent changes and draft PR evidence"
