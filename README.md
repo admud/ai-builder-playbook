@@ -33,6 +33,7 @@ npx skills add admud/ai-builder-playbook --skill ai-builder-playbook --agent cla
 | 007 | [Turn a screenshot into a responsive layout brief](tips/007-screenshot-to-layout.md) | An implementation brief with measurable constraints | Screenshot and browser |
 | 008 | [Catch a broken keyboard action](tips/008-responsive-check.md) | A failing test followed by a passing run | Node.js and Playwright |
 | 009 | [Review an AI-generated pull request](tips/009-review-evidence.md) | A short review tied to a specific change | Git and Python 3 |
+| 010 | [Check which page actually loaded](tips/010-preview-identity.md) | A test for the expected preview content | Playwright and Chromium |
 
 [JSON catalog](index.json) · [Reference log](references/agentic-coding.md) · [Contribute a workflow](CONTRIBUTING.md)
 

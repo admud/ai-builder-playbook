@@ -61,5 +61,12 @@
     "path": "tips/009-review-evidence.md",
     "outcome": "A short review tied to a specific change",
     "tools": "Git and Python 3"
+  },
+  {
+    "id": "010",
+    "title": "Check which page actually loaded",
+    "path": "tips/010-preview-identity.md",
+    "outcome": "A test for the expected preview content",
+    "tools": "Playwright and Chromium"
   }
 ]
