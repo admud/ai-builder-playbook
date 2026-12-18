@@ -14,7 +14,7 @@ Open the [desktop reference](https://github.com/admud/taste-index/blob/main/exam
 
 1. Separate text, illustration and navigation. Mark what is visible and what you would have to infer.
 2. Specify reading order before measuring spacing. The headline and action should precede decorative artwork on a phone.
-3. Sketch a two-column desktop grid and collapse it below 600 px. Compare with the [working example](https://github.com/admud/taste-index/blob/main/examples/poster.html) and [mobile result](https://github.com/admud/taste-index/blob/main/examples/after-mobile.png).
+3. Sketch a two-column desktop grid and collapse it at 700 px and below. Compare with the [working example](https://github.com/admud/taste-index/blob/main/examples/poster.html) and [mobile result](https://github.com/admud/taste-index/blob/main/examples/after-mobile.png).
 
 ## Prompt
 
