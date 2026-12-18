@@ -1,4 +1,4 @@
-# ![AI Builder Playbook — AI workflows](assets/cover.gif)
+# ![AI Builder Playbook — AI workflows](assets/social-cover-v2.gif)
 
 Copy a prompt, try it on a real task and check the result. Start with video, portraits or coding agents.
 
