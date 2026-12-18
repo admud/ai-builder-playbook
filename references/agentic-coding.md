@@ -2,7 +2,7 @@
 
 [Taste Index](https://github.com/admud/taste-index) focuses on design taste.
 This index tracks practical ideas for building and verifying software with agents.
-Start with the [verification playbook](../tips/003-agentic-coding-verification.md).
+Start with the [verification playbook](../tips/004-agentic-coding-verification.md).
 
 ## How to Track an Idea
 
