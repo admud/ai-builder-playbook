@@ -38,7 +38,7 @@ Three vertical 4:5 portraits with a shared premium visual language:
 ```text
 Create an ultra-realistic cinematic seated backlight portrait using the uploaded reference person as the main subject. Replace the person in the scene completely with the uploaded reference person while preserving their exact face, hairstyle, beard/stubble, skin tone, age, body structure, facial proportions, and overall identity.
 
-Scene: the subject is seated on a low bench or window ledge in front of a large bright rectangular window. The surrounding interior is dark and minimal, with the window acting as the main light source behind him. The bright background creates a soft glowing halo and dramatic silhouette effect.
+Scene: the subject is seated on a low bench or window ledge in front of a large bright rectangular window. The surrounding interior is dark and minimal, with the window acting as the main light source behind the subject. The bright background creates a soft glowing halo and dramatic silhouette effect.
 
 Pose: the subject is sitting in a relaxed, thoughtful pose, leaning slightly forward with elbows resting on the knees. Hands are loosely clasped between the legs, shoulders relaxed, head slightly turned to the side, looking away from camera with a calm, introspective expression.
 
@@ -58,7 +58,7 @@ Create an ultra-realistic cinematic soft backlight portrait using the uploaded r
 
 Scene: the subject stands in front of sheer white curtains with strong daylight glowing from behind. The curtains should be softly illuminated, semi-transparent, and textured like linen. The surrounding interior is dark and minimal, creating contrast between the glowing curtains and shadowed room.
 
-Pose: the subject stands slightly angled, one hand gently holding or touching the curtain, the other hand resting casually near the pocket. He looks down and away from camera with a calm, poetic, introspective expression. Body language should feel natural, elegant, and lifestyle-oriented.
+Pose: the subject stands slightly angled, one hand gently holding or touching the curtain, the other hand resting casually near the pocket. The subject looks down and away from camera with a calm, poetic, introspective expression. Body language should feel natural, elegant, and lifestyle-oriented.
 
 Outfit: soft cream or beige knit sweater, matching light trousers, premium monochrome neutral styling, clean fabric texture, no logos.
 
@@ -76,7 +76,7 @@ Create an ultra-realistic cinematic backlight portrait using the uploaded refere
 
 Scene: a dark minimal studio interior with a large glowing rectangular white light panel directly behind the subject. The background should be almost completely dark, with the bright rectangle creating a dramatic silhouette and strong rim light around the subject’s hair, jawline, shoulders, and hands.
 
-Pose: the subject is standing in a calm, elegant side-profile pose, body slightly angled toward the camera, head turned upward and to the side, looking away from the camera with a thoughtful, confident, introspective expression. His hands are gently clasped near the chest, fingers relaxed, with subtle rings if suitable.
+Pose: the subject is standing in a calm, elegant side-profile pose, body slightly angled toward the camera, head turned upward and to the side, looking away from the camera with a thoughtful, confident, introspective expression. Their hands are gently clasped near the chest, fingers relaxed, with subtle rings if suitable.
 
 Outfit: dress the subject in a premium minimal cream, beige, or off-white crewneck sweatshirt with soft fabric texture, ribbed collar and cuffs, clean luxury casual styling.
 
