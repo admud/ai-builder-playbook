@@ -2,7 +2,7 @@
 
 Turn a website into a promo video, light a portrait, or set up a coding agent. Each guide includes a prompt you can adapt and steps for checking the result.
 
-*Maintained by [@admud](https://github.com/admud) · [CC BY 4.0](LICENSE) · New playbooks added as they are built*
+*Maintained by [@admud](https://github.com/admud) · [X @md_argv](https://x.com/md_argv) · [LinkedIn](https://www.linkedin.com/in/mudddahlan/) · [CC BY 4.0](LICENSE) · New playbooks added as they are built*
 
 ![Fold before and after, from a generic headline to a small press fair with a workshop link](examples/comparison.png)
 
