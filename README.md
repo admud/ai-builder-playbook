@@ -20,6 +20,12 @@ something.
   Create three reference-guided editorial portraits with a consistent
   backlight treatment.
 
+### Coding Agents
+
+- [003 — Shared repo instructions for Claude Code and Codex](tips/003-shared-repo-instructions.md)
+
+  Start with the [copyable project templates](templates/agents/README.md) and test the same change in both tools.
+
 ## Using the Playbooks
 
 1. Open a playbook.
