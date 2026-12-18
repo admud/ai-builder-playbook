@@ -1,8 +1,26 @@
-# AI Builder Playbook
+# ![AI Builder Playbook — AI workflows](assets/cover.gif)
 
-Pick a workflow, copy its prompt and check the result. [Browse the guides](#playbooks) or [set up Claude Code and Codex](templates/agents/README.md).
+Copy a prompt, try it on a real task and check the result. Start with video, portraits or coding agents.
 
-## Try a PR review
+[Browse workflows](#playbooks) · [Set up agents](templates/agents/README.md) · [Verify a PR](tips/009-review-evidence.md)
+
+## Try a workflow
+
+[Turn a website into a promo video](tips/001-website-to-video.md), from planning the shots to exporting the final cut.
+
+<details>
+<summary>Install the verification skill</summary>
+
+[Inspect the skill](skills/ai-builder-playbook/SKILL.md)
+
+```sh
+npx skills add admud/ai-builder-playbook --skill ai-builder-playbook --agent claude-code codex
+```
+
+</details>
+
+<details>
+<summary>Try a PR review</summary>
 
 In [PR #1](https://github.com/admud/ai-builder-playbook/pull/1), two guides claimed number 003. The fix kept the original and renumbered the incoming guide to 004.
 
@@ -14,11 +32,9 @@ In [PR #1](https://github.com/admud/ai-builder-playbook/pull/1), two guides clai
 | `python3 scripts/check.py` | All four guides at that revision were linked |
 | Proposed n8n workflow | Never exercised by the index check |
 
-[Reproduce the review](tips/009-review-evidence.md) · [Inspect the verification skill](skills/ai-builder-playbook/SKILL.md)
+[Reproduce the review](tips/009-review-evidence.md)
 
-```sh
-npx skills add admud/ai-builder-playbook --skill ai-builder-playbook --agent claude-code codex
-```
+</details>
 
 ## Playbooks
 
