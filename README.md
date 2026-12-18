@@ -1,6 +1,6 @@
 # AI Builder Playbook: Copy-Paste AI Prompts and Workflows
 
-> **Step-by-step AI playbooks you can copy, fill in and run:** turn a website into a branded promo video, create cinematic AI portraits, and more. Each playbook comes from a real build, with the exact prompts, the tools used, and what went wrong.
+Turn a website into a promo video, light a portrait, or set up a coding agent. Each guide includes a prompt you can adapt and steps for checking the result.
 
 *Maintained by [@admud](https://github.com/admud) · [CC BY 4.0](LICENSE) · New playbooks added as they are built*
 
@@ -10,11 +10,13 @@
 |---|---|---|---|
 | 001 | [Website to Video](tips/001-website-to-video.md) | A branded promotional video generated from any website, plus reference-inspired variants and localized voiceovers | Codex, HyperFrames, a text-to-speech provider |
 | 002 | [Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md) | Three consistent, editorial 4:5 portraits from one reference photo, lit by a window, sheer curtains or a studio panel | Any image generator that accepts reference images |
+| 003 | [Shared repo instructions](tips/003-shared-repo-instructions.md) | A shared project guide and a repeatable check | Claude Code and Codex |
 
 ### By topic
 
 - **AI video and motion:** [001 Website to Video](tips/001-website-to-video.md)
 - **AI images and portraits:** [002 Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md)
+- **Coding agents** — [003 Shared repo instructions](tips/003-shared-repo-instructions.md) · [Project templates](templates/agents/README.md)
 
 ## How to use a playbook
 
@@ -31,7 +33,7 @@ New playbooks follow the [tip template](templates/tip.md).
 
 ## Follow the builds
 
-Each playbook has a demo on [Instagram](https://www.instagram.com/mudaibuilder/).
+Watch selected demos on [Instagram](https://www.instagram.com/mudaibuilder/).
 
 ## License
 
