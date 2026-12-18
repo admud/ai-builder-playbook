@@ -11,12 +11,14 @@ Turn a website into a promo video, light a portrait, or set up a coding agent. E
 | 001 | [Website to Video](tips/001-website-to-video.md) | A branded promotional video generated from any website, plus reference-inspired variants and localized voiceovers | Codex, HyperFrames, a text-to-speech provider |
 | 002 | [Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md) | Three consistent, editorial 4:5 portraits from one reference photo, lit by a window, sheer curtains or a studio panel | Any image generator that accepts reference images |
 | 003 | [Shared repo instructions](tips/003-shared-repo-instructions.md) | A shared project guide and a repeatable check | Claude Code and Codex |
+| 004 | [Verify an agent-built change](tips/004-agentic-coding-verification.md) | A PR summary with acceptance criteria and evidence for the exact commit | Coding agent, project tests and local or staging runtime |
 
 ### By topic
 
 - **AI video and motion:** [001 Website to Video](tips/001-website-to-video.md)
 - **AI images and portraits:** [002 Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md)
 - **Coding agents** — [003 Shared repo instructions](tips/003-shared-repo-instructions.md) · [Project templates](templates/agents/README.md)
+- **Verification** — [004 Verify an agent-built change](tips/004-agentic-coding-verification.md) · [Agentic coding reference log](references/agentic-coding.md)
 
 ## How to use a playbook
 
