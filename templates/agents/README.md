@@ -14,4 +14,4 @@ Use [architecture](docs/architecture.md) for system boundaries, [decisions](docs
 
 For this playbook, run `python3 scripts/check.py` at the repository root. Adding a tip without a README link should fail. The check verifies the index only. A person still needs to try the tutorial.
 
-[Read the full guide](../../tips/003-shared-repo-instructions.md) · [AI Builder Playbook by admud](https://github.com/admud/ai-builder-playbook) · [CC BY 4.0](../../LICENSE.md)
+[Read the full guide](../../tips/003-shared-repo-instructions.md) · [AI Builder Playbook by admud](https://github.com/admud/ai-builder-playbook) · [CC BY 4.0](../../LICENSE)

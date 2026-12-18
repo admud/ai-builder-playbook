@@ -1,45 +1,40 @@
-# AI Builder Playbook
+# AI Builder Playbook: Copy-Paste AI Prompts and Workflows
 
-Practical prompts, workflows, and lessons from building AI products in public.
+Turn a website into a promo video, light a portrait, or set up a coding agent. Each guide includes a prompt you can adapt and steps for checking the result.
 
-Use these playbooks as starting points, adapt them to your project, and ship
-something.
+*Maintained by [@admud](https://github.com/admud) · [CC BY 4.0](LICENSE) · New playbooks added as they are built*
 
 ## Playbooks
 
-### Video and Motion
+| # | Playbook | What you make | Tools |
+|---|---|---|---|
+| 001 | [Website to Video](tips/001-website-to-video.md) | A branded promotional video generated from any website, plus reference-inspired variants and localized voiceovers | Codex, HyperFrames, a text-to-speech provider |
+| 002 | [Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md) | Three consistent, editorial 4:5 portraits from one reference photo, lit by a window, sheer curtains or a studio panel | Any image generator that accepts reference images |
+| 003 | [Shared repo instructions](tips/003-shared-repo-instructions.md) | A shared project guide and a repeatable check | Claude Code and Codex |
 
-- [001 — Website to Video](tips/001-website-to-video.md)
+### By topic
 
-  Create branded promotional videos with Codex and HyperFrames.
+- **AI video and motion:** [001 Website to Video](tips/001-website-to-video.md)
+- **AI images and portraits:** [002 Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md)
+- **Coding agents** — [003 Shared repo instructions](tips/003-shared-repo-instructions.md) · [Project templates](templates/agents/README.md)
 
-### Images and Portraits
+## How to use a playbook
 
-- [002 — Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md)
+1. Open a playbook and read its recommended workflow.
+2. Replace every `[PLACEHOLDER]` in the prompt.
+3. Run the prompt in the named tools, one step at a time.
+4. Review the output before you publish it. Each playbook lists what to check.
 
-  Create three reference-guided editorial portraits with a consistent
-  backlight treatment.
+New playbooks follow the [tip template](templates/tip.md).
 
-### Coding Agents
+## Related
 
-- [003 — Shared repo instructions for Claude Code and Codex](tips/003-shared-repo-instructions.md)
+- **[Taste Index](https://github.com/admud/taste-index):** landing page inspiration galleries, AI prompts and a taste checklist for making beautiful landing pages with AI.
 
-  Start with the [copyable project templates](templates/agents/README.md) and test the same change in both tools.
+## Follow the builds
 
-## Using the Playbooks
-
-1. Open a playbook.
-2. Replace every `[PLACEHOLDER]`.
-3. Run the prompt in the named tools.
-4. Review the output before publishing it.
-
-New playbooks use the [tip template](templates/tip.md).
-
-## Follow the Builds
-
-Watch the demos on [Instagram](https://www.instagram.com/mudaibuilder/).
+Watch selected demos on [Instagram](https://www.instagram.com/mudaibuilder/).
 
 ## License
 
-The written content is available under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Copyright 2026 admud. The written content is available under the [Creative Commons Attribution 4.0 International License](LICENSE). You may share and adapt it for any purpose with appropriate attribution.
