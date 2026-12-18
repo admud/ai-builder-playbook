@@ -1,24 +1,24 @@
-# AI Builder Playbook: Copy-Paste AI Prompts and Workflows
+# AI Builder Playbook
 
-Turn a website into a promo video, light a portrait, or set up a coding agent. Each guide includes a prompt you can adapt and steps for checking the result.
+Pick a workflow, copy its prompt and check the result. [Browse the guides](#playbooks) or [set up Claude Code and Codex](templates/agents/README.md).
 
-*Maintained by [@admud](https://github.com/admud) · [X @md_argv](https://x.com/md_argv) · [LinkedIn](https://www.linkedin.com/in/mudddahlan/) · [CC BY 4.0](LICENSE) · New playbooks added as they are built*
+## Try a PR review
 
-![Fold before and after, from a generic headline to a small press fair with a workshop link](examples/comparison.png)
+In [PR #1](https://github.com/admud/ai-builder-playbook/pull/1), two guides claimed number 003. The fix kept the original and renumbered the incoming guide to 004.
 
-**Try the same example** · [Critique the copy](tips/005-landing-page-critique.md) → [Specify the layout](tips/007-screenshot-to-layout.md) → [Test the keyboard action](tips/008-responsive-check.md)
+> Review commit `75fe5e0`. Did both guides survive? Check the README links and tell me what the test leaves unverified.
 
-## Install the review skill
+| Evidence | Result |
+|---|---|
+| Files at that commit | Both 003 and 004 exist |
+| `python3 scripts/check.py` | All four guides at that revision were linked |
+| Proposed n8n workflow | Never exercised by the index check |
 
-Review the [skill instructions](skills/ai-builder-playbook/SKILL.md), then run this from your project with Node.js installed.
+[Reproduce the review](tips/009-review-evidence.md) · [Inspect the verification skill](skills/ai-builder-playbook/SKILL.md)
 
 ```sh
 npx skills add admud/ai-builder-playbook --skill ai-builder-playbook --agent claude-code codex
 ```
-
-Ask your agent to “Use ai-builder-playbook to review my diff, test one failure case and draft the evidence for my PR.”
-
-[JSON catalog](index.json) · [Contribute a tested workflow](CONTRIBUTING.md) · [Mud AI Builder](https://github.com/admud/mudaibuilder)
 
 ## Playbooks
 
@@ -34,23 +34,7 @@ Ask your agent to “Use ai-builder-playbook to review my diff, test one failure
 | 008 | [Catch a broken keyboard action](tips/008-responsive-check.md) | A failing test followed by a passing run | Node.js and Playwright |
 | 009 | [Review an AI-generated pull request](tips/009-review-evidence.md) | A short review tied to a specific change | Git and Python 3 |
 
-### By topic
-
-- **Worked examples** — [005 Headline critique](tips/005-landing-page-critique.md) · [006 Shared setup](tips/006-shared-instructions.md) · [007 Layout brief](tips/007-screenshot-to-layout.md) · [008 Keyboard test](tips/008-responsive-check.md) · [009 PR review](tips/009-review-evidence.md)
-
-- **AI video and motion:** [001 Website to Video](tips/001-website-to-video.md)
-- **AI images and portraits:** [002 Cinematic Backlight Portraits](tips/002-cinematic-backlight-portraits.md)
-- **Coding agents** — [003 Shared repo instructions](tips/003-shared-repo-instructions.md) · [Project templates](templates/agents/README.md)
-- **Verification** — [004 Verify an agent-built change](tips/004-agentic-coding-verification.md) · [Agentic coding reference log](references/agentic-coding.md)
-
-## How to use a playbook
-
-1. Open a playbook and read its recommended workflow.
-2. Replace every `[PLACEHOLDER]` in the prompt.
-3. Run the prompt in the named tools, one step at a time.
-4. Review the output before you publish it. Each playbook lists what to check.
-
-New playbooks follow the [tip template](templates/tip.md).
+[JSON catalog](index.json) · [Reference log](references/agentic-coding.md) · [Contribute a workflow](CONTRIBUTING.md)
 
 ## Related
 
@@ -58,7 +42,7 @@ New playbooks follow the [tip template](templates/tip.md).
 
 ## Follow the builds
 
-Watch selected demos on [Instagram](https://www.instagram.com/mudaibuilder/).
+[Mud AI Builder](https://github.com/admud/mudaibuilder) · [X @md_argv](https://x.com/md_argv) · [LinkedIn](https://www.linkedin.com/in/mudddahlan/) · [Instagram demos](https://www.instagram.com/mudaibuilder/)
 
 ## License
 
