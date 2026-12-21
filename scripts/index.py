@@ -29,6 +29,14 @@ for line in (root / "README.md").read_text(encoding="utf-8").splitlines():
         if section == "Datasets for AI UI generation":
             records[-1]["license_notes"] = cells[2]
 
+tip_files = {path.relative_to(root).as_posix() for path in (root / "tips").glob("*.md")}
+listed_paths = [row["path"] for row in records if "path" in row]
+missing = sorted(tip_files - set(listed_paths))
+if missing:
+    raise SystemExit("Missing Playbooks table entries: " + ", ".join(missing))
+if len(set(listed_paths)) != len(listed_paths):
+    raise SystemExit("Duplicate tip path in Playbooks table")
+
 keys = [row.get("id") or (row["category"], row["url"]) for row in records]
 if not keys or len(set(keys)) != len(keys):
     raise SystemExit("Empty index or duplicate entry")
