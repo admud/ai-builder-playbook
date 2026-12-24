@@ -68,5 +68,12 @@
     "path": "tips/010-preview-identity.md",
     "outcome": "A test for the expected preview content",
     "tools": "Playwright and Chromium"
+  },
+  {
+    "id": "011",
+    "title": "Measure codebase improvements",
+    "path": "tips/011-measure-codebase-improvements.md",
+    "outcome": "Evidence-backed CI, runtime, and maintenance improvements",
+    "tools": "Coding agent, CI run history and local fixtures"
   }
 ]

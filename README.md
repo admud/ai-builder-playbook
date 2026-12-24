@@ -50,6 +50,7 @@ In [PR #1](https://github.com/admud/ai-builder-playbook/pull/1), two guides clai
 | 008 | [Catch a broken keyboard action](tips/008-responsive-check.md) | A failing test followed by a passing run | Node.js and Playwright |
 | 009 | [Review an AI-generated pull request](tips/009-review-evidence.md) | A short review tied to a specific change | Git and Python 3 |
 | 010 | [Check which page actually loaded](tips/010-preview-identity.md) | A test for the expected preview content | Playwright and Chromium |
+| 011 | [Measure codebase improvements](tips/011-measure-codebase-improvements.md) | Evidence-backed CI, runtime, and maintenance improvements | Coding agent, CI run history and local fixtures |
 
 [JSON catalog](index.json) · [Reference log](references/agentic-coding.md) · [Contribute a workflow](CONTRIBUTING.md)
 
